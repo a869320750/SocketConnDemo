@@ -1,0 +1,13 @@
+* text=auto
+
+# C# source
+*.cs text diff=csharp
+*.csproj text
+*.sln text
+
+# Markdown
+*.md text
+
+# Config
+*.config text
+*.xml text
