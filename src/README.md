@@ -225,7 +225,7 @@ main()
 ### 4.1 定义自己的消息类
 
 ```cpp
-// SteelMessage.hpp — 钢铁行业铁水数据
+
 #include <RelayKit/RelayKit.hpp>
 using namespace relaykit;
 
